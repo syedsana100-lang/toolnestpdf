@@ -1,4 +1,4 @@
-export const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://yourdomain.com";
+export const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://toolnestpdf.vercel.app";
 export const SITE_NAME = "ToolNest";
 // Messages from the contact form open in the visitor's email app addressed to this email.
 export const CONTACT_EMAIL = "hello@yourdomain.com";

@@ -379,7 +379,7 @@ async function pdfItems(f: File, say: (s: string) => void): Promise<PageExtract[
           if (w > vp.width * 0.45 && h > 0.2 && h <= 14) {
             rules.push({ y: (y1 + y2) / 2, x1: Math.min(x1, x2), x2: Math.max(x1, x2), thickness: h });
           }
-        } else if (fn === OPS.stroke || fn === OPS.closePathStroke || fn === OPS.fill || fn === OPS.eoFill) {
+        } else if (fn === OPS.stroke || fn === OPS.closeStroke || fn === OPS.fill || fn === OPS.eoFill) {
           if (pathPts.length >= 2) {
             for (let pIdx = 1; pIdx < pathPts.length; pIdx++) {
               const [x1, y1] = pathPts[pIdx - 1];
